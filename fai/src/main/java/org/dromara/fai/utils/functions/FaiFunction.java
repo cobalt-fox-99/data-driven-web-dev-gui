@@ -34,3 +34,5 @@ public interface FaiFunction extends FaiToolProvider, Serializable {
 
     int numberOfParameters();
 }
+
+// b652d1

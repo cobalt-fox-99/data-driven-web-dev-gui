@@ -11,3 +11,5 @@ public interface FaiVoidFunc4<P1, P2, P3, P4> extends FaiFunction {
     }
 
 }
+
+// 57a7d1
